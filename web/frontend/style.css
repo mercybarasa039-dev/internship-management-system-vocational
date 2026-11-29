@@ -1,0 +1,229 @@
+:root {
+    --primary-color: #b31d24;
+    --primary-dark: #7a1118;
+    --secondary-color: #d4a73d;
+    --secondary-soft: #f5e1a3;
+    --page-bg: #f5efe7;
+    --card-bg: rgba(255, 255, 255, 0.96);
+    --text-color: #2b1e1d;
+    --text-muted: #6b5b58;
+    --border-color: #e8d9ae;
+    --shadow-color: rgba(64, 18, 20, 0.18);
+    --error: #d62828;
+    --success: #2e8b57;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background:
+        linear-gradient(135deg, rgba(86, 9, 15, 0.92), rgba(120, 25, 27, 0.82), rgba(146, 114, 41, 0.74)),
+        url('images/background.jpg') center/cover no-repeat fixed;
+}
+
+/* Container for Auth Pages (Login, Register, Reset) */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    padding: 24px;
+}
+
+/* Card Container */
+.card {
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    border-radius: 18px;
+    padding: 32px;
+    width: 100%;
+    max-width: 440px;
+    box-shadow: 0 18px 35px -18px var(--shadow-color);
+    border: 1px solid rgba(212, 167, 61, 0.4);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color), var(--primary-color));
+}
+
+.card h2, .card h3 {
+    margin-top: 0;
+    color: var(--text-color);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    font-size: 14px;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+/* Form Controls */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--text-color);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: #fffdfb;
+    color: var(--text-color);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(212, 167, 61, 0.18);
+}
+
+/* Red and Gold Buttons */
+.btn {
+    width: 100%;
+    padding: 13px 16px;
+    background: linear-gradient(135deg, var(--primary-color), #cc2d35);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    box-shadow: 0 10px 20px -12px rgba(161, 28, 35, 0.9);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary-color));
+    transform: translateY(-1px);
+    filter: brightness(1.02);
+}
+
+button.btn,
+a.btn {
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+/* Alerts */
+.alert {
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+}
+
+.alert-danger {
+    background-color: #fff0f1;
+    color: var(--error);
+    border-color: #f5c2c7;
+}
+
+.alert-success {
+    background-color: #f3fbf7;
+    color: var(--success);
+    border-color: #cfe9db;
+}
+
+/* Links */
+.links {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.links a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid rgba(212, 167, 61, 0.5);
+    margin: 18px 0;
+}
+
+/* Utility extras for a refined red-and-gold frontend */
+.page-header {
+    background: linear-gradient(135deg, rgba(163, 31, 38, 0.96), rgba(116, 84, 28, 0.92));
+    color: #fff;
+    padding: 22px 24px;
+    border-radius: 18px;
+    box-shadow: 0 15px 25px -18px rgba(60, 20, 18, 0.7);
+}
+
+.page-header h1,
+.page-header h2,
+.page-header h3 {
+    color: #fff;
+    margin: 0 0 8px 0;
+}
+
+.panel {
+    background: var(--card-bg);
+    border: 1px solid rgba(212, 167, 61, 0.38);
+    border-radius: 16px;
+    box-shadow: 0 12px 25px -20px rgba(66, 24, 18, 0.35);
+}
+
+.action-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+.subtle-pill {
+    display: inline-block;
+    background: rgba(212, 167, 61, 0.15);
+    border: 1px solid rgba(212, 167, 61, 0.45);
+    color: var(--primary-dark);
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-size: 12px;
+    font-weight: 700;
+}
