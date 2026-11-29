@@ -1,8 +1,4 @@
 # internship-management-system-vocational
-## Here’s README-ready text you can copy and paste:
-
-# Vocational Internship Management System
-
 ## Project description
 The Vocational Internship Management System helps a vocational institute coordinate student internships from placement applications through final sign-off. It combines a PHP and MySQL web portal with a React Native mobile app built using Expo and TypeScript, both connected to a shared backend.
 
